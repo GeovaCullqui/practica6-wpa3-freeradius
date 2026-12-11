@@ -1,0 +1,8 @@
+*.key
+*.pem.key
+*.p12
+*.pfx
+*privkey*
+*private*
+*.rnd
+dh
